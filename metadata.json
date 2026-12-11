@@ -1,0 +1,8 @@
+{
+  "name": "CareWell Medicals",
+  "description": "Community pharmacy website with live medicine stock search and a compact admin panel to view, add, and manage medicine inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
